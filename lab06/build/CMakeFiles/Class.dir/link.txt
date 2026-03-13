@@ -1,0 +1,1 @@
+/usr/bin/c++ -g -rdynamic -Wl,--dependency-file=CMakeFiles/Class.dir/link.d CMakeFiles/Class.dir/main.cpp.o CMakeFiles/Class.dir/src/Service.cpp.o CMakeFiles/Class.dir/src/SnowCannon.cpp.o -o Class

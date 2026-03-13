@@ -1,0 +1,3 @@
+/home/stud2024/4zagala/3s/cpp/lab07/build/CMakeFiles/Class.dir
+/home/stud2024/4zagala/3s/cpp/lab07/build/CMakeFiles/edit_cache.dir
+/home/stud2024/4zagala/3s/cpp/lab07/build/CMakeFiles/rebuild_cache.dir

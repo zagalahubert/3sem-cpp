@@ -1,0 +1,2 @@
+These are my assignments I did during my C++ course on 3rd semester. 
+Concept for each task was that I was given file main.cpp which I couldn't change. I had to create backend code in order so that main.cpp would work as intended and described in it. Tasks relied heavily on OOP.
